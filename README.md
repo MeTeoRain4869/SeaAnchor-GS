@@ -46,7 +46,7 @@ COLMAP-style datasets should contain `images/` and `sparse/`.
 
 ## Acknowledgements
 
-We thank the authors of [3D Gaussian Splatting](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/) and [FastGS](https://github.com/fastgs/FastGS) for their inspiring works and open-source contributions.
+We thank the authors of [3D Gaussian Splatting](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/), [Deformable 3D Gaussians](https://github.com/ingra14m/Deformable-3D-Gaussians), and [FastGS](https://github.com/fastgs/FastGS) for their inspiring works and open-source contributions.
 
 ## Citation
 
